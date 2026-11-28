@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-11-22T15:00:37.855Z",
+  "checked_at": "2026-11-28T15:56:04.378Z",
   "source": "https://www.oslo.kommune.no/barnehage/ledige-barnehageplasser/",
   "hits": [
     {
       "bydel": "Alna",
-      "updated": "16. november 2026",
+      "updated": "27. november 2026",
+      "url": "https://www.oslo.kommune.no/barnehage/finn-barnehage-i-oslo/furustien-barnehage",
+      "name": "Furustien barnehage",
+      "text": "Furustien barnehage: 1 plass under 3 år, ledig fra desember."
+    },
+    {
+      "bydel": "Alna",
+      "updated": "27. november 2026",
       "url": "https://www.oslo.kommune.no/barnehage/finn-barnehage-i-oslo/lutvannskollen-barnehage",
       "name": "Lutvannskollen barnehage",
       "text": "Lutvannskollen barnehage: 2 plasser under 3 år, ledig fra november"
-    },
-    {
-      "bydel": "Frogner",
-      "updated": "18. november 2026",
-      "url": "https://www.oslo.kommune.no/barnehage/finn-barnehage-i-oslo/rosenborg-barnehage",
-      "name": "Rosenborg barnehage",
-      "text": "Rosenborg barnehage: 2 plasser ledig for barn 3-6 år (evt barn født 2024), ledig i oktober/november"
     },
     {
       "bydel": "Grorud",
